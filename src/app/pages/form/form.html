@@ -1,0 +1,47 @@
+<div class="container bg-body-tertiary">
+    <div>
+        <h1 class="mt-3 text-center bg-black text-white p-4 fw-bold font-monospace">Add Employee</h1>
+    </div>
+    <div class="mt-3">
+        <label class="form-label font-monospace" for="first-name">First Name</label>
+        <input type="text" class="form-control" id="first-name" [(ngModel)]="employee.firstName">
+    </div>
+
+    <div class="mt-2">
+        <label class="form-label font-monospace" for="last-name">Last Name</label>
+        <input type="text" class="form-control" id="last-name" [(ngModel)]="employee.lastName">
+    </div>
+
+    <div class="mt-2">
+        <label class="form-label font-monospace" for="email">Email</label>
+        <input type="email" class="form-control" id="email" [(ngModel)]="employee.email">
+    </div>
+
+    <div class="mt-2">
+        <label class="form-label font-monospace" for="department-option">Select Department</label>
+        <select class="form-select" id="department-option" [(ngModel)]="employee.department">
+            <option value="Select Department">Select Department</option>
+            <option value="Health">Health</option>
+            <option value="Construction">Construction</option>
+            <option value="IT">IT</option>
+            <option value="Human Resource">Human Resource</option>
+        </select>
+    </div>
+
+    <div class="mt-2">
+        <label class="form-label font-monospace" for="role-option">Select Role</label>
+        <select class="form-select" id="role-option" [(ngModel)]="employee.role">
+            <option value="Select Role">Select Role</option>
+            <option value="Health">Health</option>
+            <option value="Construction">Construction</option>
+            <option value="IT">IT</option>
+            <option value="Human Resource">Human Resource</option>
+        </select>
+    </div>
+
+    <div class="mt-3 text-center">
+        <button (click)="addEmployee()" class="btn btn-primary">Add</button>
+    </div>
+
+
+</div>
